@@ -255,6 +255,8 @@ The project uses **Azure Logic Apps and Azure Data Factory** to send automated e
 
 The `medisphere-logic-apps` Logic App contains a four-step workflow. It is triggered through an HTTP endpoint stored in the global parameter `logic_apps_url`.
 
+<img width="627" height="788" alt="image" src="https://github.com/user-attachments/assets/f75356b9-3e1e-4f24-aebf-737f7ae36cc8" />
+
 The workflow performs the following steps:
 
 1. **Create HTML Table:** Converts the `status_table` JSON array received in the request body into an HTML table.
